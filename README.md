@@ -1,6 +1,6 @@
 ## Nice to meet you, I am `SeRazon` 🥳
 ### You can call me `星鸿` in Chinese or `SeRazon` in English.
-> A junior developer from **Nanchang, China**.
+> A developer from **Nanchang, China**.
 
 ### 📫 Contact Me
 
@@ -17,7 +17,7 @@
   </a>
 </p>
 
-*   **🧠 Special Capabilities**: Proficient in **AI-Assisted Programming** & Passionate about **Competitive Programming** 
+*   **Special Capabilities**: Proficient in **AI-Assisted Programming** & Passionate about **Competitive Programming** 
 
 ### 📑My Image
 <!--<img  src="https://github-readme-stats.vercel.app/api?username=SeRazon&bg_color=30,e96443,904e95&title_color=fff&text_color=fff" />
